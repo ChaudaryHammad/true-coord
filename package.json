@@ -1,6 +1,6 @@
 {
   "name": "true-coord",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Free, open-source geocoding library with offline country lookup and OpenStreetMap integration",
   "main": "dist/index.cjs",
   "module": "dist/index.mjs",
