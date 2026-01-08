@@ -1,0 +1,52 @@
+{
+  "name": "true-coord",
+  "version": "1.0.1",
+  "description": "Free, open-source geocoding library with offline country lookup and OpenStreetMap integration",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src/data/countries.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "test": "node src/test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "geocoding",
+    "reverse-geocoding",
+    "openstreetmap",
+    "nominatim",
+    "coordinates",
+    "location",
+    "maps",
+    "free",
+    "offline"
+  ],
+  "author": "Chaudary Hammad",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ChaudaryHammad/true-coord"
+  },
+  "bugs": {
+    "url": "https://github.com/ChaudaryHammad/true-coord/issues"
+  },
+  "homepage": "hhttps://github.com/ChaudaryHammad/true-coord#readme",
+  "devDependencies": {
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "rollup": "^4.9.6"
+  }
+}
