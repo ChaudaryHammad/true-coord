@@ -1,4 +1,4 @@
-# trueCoord
+# true-coord
 
 [![npm version](https://img.shields.io/npm/v/true-coord.svg)](https://www.npmjs.com/package/true-coord)
 [![License](https://img.shields.io/npm/l/true-coord.svg)](https://github.com/ChaudaryHammad/true-coord/blob/main/LICENSE)
